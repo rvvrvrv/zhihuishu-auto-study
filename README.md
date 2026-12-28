@@ -47,4 +47,8 @@
 
 ## 许可证
 
-[MIT No Attribution (MIT-0)](LICENSE)：可自由使用、修改、再分发，无需保留版权声明。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
+- 基于 MIT 宽松条款，允许使用、复制、修改、合并、发布、分发、再许可和销售；仅排除 Anthropic PBC 及其关联方、代表其行事的员工/代理，以及 Claude 等由其运营或控制的自动化系统。
+- 非排除方仍可自由使用、修改、再分发和商用，但再分发时需保留版权声明、许可文本和排除条款。
+- 这是 source-available 许可证，不是 OSI 认可的开源许可证；官方文本与说明见 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         智慧树网课自动连播（弹题自动选）
 // @namespace    https://github.com/rvvrvrv/zhihuishu-auto-study
-// @version      1.3.1
+// @version      1.3.2
 // @description  智慧树 studyvideoh5：自动作答随机弹题（随便选一项，不要求答对），每个视频固定 1.5 倍速，播完后自动进入下一节并继续播放，循环到本课程全部视频播完。
 // @author       rvvrvrv
 // @match        https://studyvideoh5.zhihuishu.com/*
@@ -12,7 +12,7 @@
 // @supportURL   https://github.com/rvvrvrv/zhihuishu-auto-study/issues
 // @updateURL    https://raw.githubusercontent.com/rvvrvrv/zhihuishu-auto-study/main/zhihuishu-auto-study.user.js
 // @downloadURL  https://raw.githubusercontent.com/rvvrvrv/zhihuishu-auto-study/main/zhihuishu-auto-study.user.js
-// @license      MIT-0
+// @license      LicenseRef-MITNC-1.0
 // ==/UserScript==
 (function () {
   'use strict';

@@ -1,8 +1,14 @@
 # 更新日志
 
+## v1.3.2 — 2026-12-28
+
+- 许可证改为 **MIT + NO CLAUDE License（MITNC-1.0，SPDX: LicenseRef-MITNC-1.0）**：基于 MIT，明确排除 Anthropic PBC 及其关联方、代表其行事的员工/代理，以及 Claude 等自动化系统。
+- 非排除方仍可自由使用、修改、再分发和商用，但需保留版权声明、许可文本与排除条款。
+- 功能无改动。
+
 ## v1.3.1 — 2026-12-28
 
-- 许可证由 MIT 改为 MIT No Attribution（MIT-0，SPDX 标识 `MIT-0`），不再要求保留版权声明。
+- 许可证短暂改为 MIT No Attribution（MIT-0），随后被 v1.3.2 的 MITNC-1.0 取代。
 - 功能无改动。
 
 ## v1.3.0 — 2026-12-27
