@@ -47,4 +47,4 @@
 
 ## 许可证
 
-[MIT](LICENSE)
+[MIT No Attribution (MIT-0)](LICENSE)：可自由使用、修改、再分发，无需保留版权声明。
