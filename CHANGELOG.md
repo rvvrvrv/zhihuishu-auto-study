@@ -1,5 +1,14 @@
 # 更新日志
 
+## v1.4.0 — 2026-12-28
+
+- 新增**可选的 2 倍速加速模式**（默认关闭）：页面左下角新增「倍速」按钮，可在「标准 1.5x」与「加速 2x」之间切换，选择保存到 localStorage（`zz-study-helper-boost`），刷新后保持。
+- 默认倍速保持 1.5x；标准模式不安装任何伪装，并恢复原生 `playbackRate` descriptor。
+- 加速模式通过原型级 `HTMLMediaElement.prototype.playbackRate` getter 伪装（页面读到 `CFG.hideRate` = 1.5x，真实 2x），绕过站点 `onTime` 里 `1.8 < video.playbackRate` 的前端检查；徽标/按钮/日志标注「加速模式(风险)」。
+- 新增 `CFG.safeRate` / `CFG.boostRate` / `CFG.boostEnabled` / `CFG.hideRate` 配置项；原 `CFG.targetRate` 拆分为上述字段。
+- README 新增「倍速选项与风险」章节：说明前端检测与绕过原理、实测结果，以及服务端仍可能通过 `learningTimeRecord` 的 `ewssw` 上报序列推断真实倍速、判定异常/不计学时/清进度/封号等风险。
+- 许可证由 MITNC-1.0 升级为 **MIT + No Capture License（MITNC-1.1，SPDX: LicenseRef-MITNC-1.1）**：改为基于行为的排除规则（不对称研究限制 / 不对称 VIP 门槛），移除对特定公司的点名；连续 30 天公开可验证地纠正后恢复前瞻性权利；已发布的旧版本仍适用各自原来的许可证。
+
 ## v1.3.2 — 2026-12-28
 
 - 许可证改为 **MIT + NO CLAUDE License（MITNC-1.0，SPDX: LicenseRef-MITNC-1.0）**：基于 MIT，明确排除 Anthropic PBC 及其关联方、代表其行事的员工/代理，以及 Claude 等自动化系统。
