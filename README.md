@@ -12,6 +12,12 @@
 
 ## 安装
 
+### 从 GreasyFork（油叉）安装（推荐）
+
+打开 [GreasyFork 脚本页](https://greasyfork.org/zh-CN/scripts/613379) 点击「安装此脚本」。
+
+### 从 GitHub 安装
+
 1. 在 Edge / Chrome 安装 [Tampermonkey（篡改猴）](https://www.tampermonkey.net/) 扩展。
 2. 打开安装地址：<https://raw.githubusercontent.com/rvvrvrv/zhihuishu-auto-study/main/zhihuishu-auto-study.user.js>
 3. 在 Tampermonkey 安装页点击「安装」。
