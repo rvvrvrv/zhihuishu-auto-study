@@ -1,5 +1,10 @@
 # 更新日志
 
+## v1.4.1 — 2026-12-28
+
+- 许可证从 MITNC-1.1 切回 **MIT + NO CLAUDE License（MITNC-1.0，SPDX: LicenseRef-MITNC-1.0）**：上游 MITNC v1.1 把「点名排除 Anthropic / Claude」改成了行为规则的 No Capture 条款，不符合本仓库原意；v1.4.1 恢复 v1.3.2 的原始 MITNC-1.0 全文（版权人 rvvrvrv）与 `@license LicenseRef-MITNC-1.0`。
+- 功能与 v1.4.0 完全一致（默认 1.5x 标准模式 + 可选 2x 加速模式，风险说明不变）。
+
 ## v1.4.0 — 2026-12-28
 
 - 新增**可选的 2 倍速加速模式**（默认关闭）：页面左下角新增「倍速」按钮，可在「标准 1.5x」与「加速 2x」之间切换，选择保存到 localStorage（`zz-study-helper-boost`），刷新后保持。
